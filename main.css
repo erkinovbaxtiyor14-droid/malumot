@@ -1,0 +1,18 @@
+body{
+    background-image: url(https://khatdecor.uz/wp-content/uploads/2025/05/115021.webp);
+}
+
+.div2{
+    display: flex;
+}
+.send{
+   background-color: orange;
+   border: none;
+   border-radius: 3px;
+   border-width: 8px;
+   
+}
+.big{
+   margin-left: 600px;
+   margin-top: 280px;
+}
